@@ -1,0 +1,3 @@
+/.env
+/data/monthly-adjusted-prices.csv
+__pycache__/

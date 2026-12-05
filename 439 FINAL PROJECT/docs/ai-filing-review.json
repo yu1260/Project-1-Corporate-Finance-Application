@@ -1,0 +1,12 @@
+{
+  "route": "Manual prompt and pasted response",
+  "model_tool": "OpenAI Codex",
+  "source": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+  "source_section": "Item 7, Membership Fees",
+  "prompt": "You are reviewing a 7% annual Costco membership-fee growth assumption. Using only the excerpts below, identify one reason to challenge the assumption. Explain why the passage matters without inventing a forecast or asserting causation beyond the excerpt. Return a JSON object with exactly three string fields: source_id, quote, and challenge. Copy the supporting quote verbatim.\n\nrenewal: Our worldwide renewal rate is adversely impacted by membership growth in certain international markets and a higher penetration of memberships sold online, including through digital membership promotions, which renew at a slightly lower rate on average.\npricing: The fee income increase accounted for approximately 30% and 40% of membership income growth during 2026 and 2025.",
+  "raw_response": "{\n  \"source_id\": \"pricing\",\n  \"quote\": \"The fee income increase accounted for approximately 30% and 40% of membership income growth during 2026 and 2025.\",\n  \"challenge\": \"Part of recent membership-fee growth came from a prior price increase. As that boost fades, 7% annual growth depends more on new sign-ups and Executive upgrades. The filing supports testing a slower-growth case, but it does not establish that 5% is the right forecast.\"\n}",
+  "app_result": "Citation matched. Analyst review required.",
+  "screenshot": "ai-filing-review-screenshot.png",
+  "student_verification": "The student checked the surrounding filing passage and confirmed the interpretation.",
+  "disposition": "Accepted as a qualitative challenge to the growth assumption. The 30% and 40% figures refer to the fee increase's share of membership income growth in FY2026 and FY2025, respectively. The 5% case remains an analyst-selected sensitivity. The filing does not quantify a future growth rate."
+}

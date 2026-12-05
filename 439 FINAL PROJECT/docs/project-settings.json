@@ -1,0 +1,25 @@
+{
+  "deadline": "2026-12-10",
+  "deadline_time": "23:59",
+  "deadline_timezone": "America/Indianapolis",
+  "issuer": "Costco Wholesale Corporation",
+  "ticker": "COST",
+  "decision_cutoff": "2026-12-01",
+  "decision_cutoff_basis": "Regular U.S. equity market close, 4:00 p.m. Eastern",
+  "maximum_position_weight": 0.05,
+  "funding_ticker": "VT",
+  "entry_price_to_base_dcf": 0.90,
+  "market_quote": {
+    "ticker": "COST",
+    "date": "2026-12-01",
+    "unadjusted_close_usd": 1077.06,
+    "source": "https://finance.yahoo.com/quote/COST/history/",
+    "cross_check": "https://chartexchange.com/symbol/nasdaq-cost/historical/"
+  },
+  "portfolio_data_status": "Verified aligned adjusted closes for 62 completed months through 2026-11-30. The decision cutoff is 2026-12-01.",
+  "valuation_filing": {
+    "period_end": "2026-08-30",
+    "filing_date": "2026-10-07",
+    "sec_filing_index": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/0000909832-26-000093-index.htm"
+  }
+}

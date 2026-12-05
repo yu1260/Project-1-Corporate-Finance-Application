@@ -1,0 +1,10 @@
+[
+  {
+    "artifact": "analysis.py",
+    "sha256": "B924B30DF638B57567D237A179304367EBC7B674841B838E2400422D58CC301C"
+  },
+  {
+    "artifact": "investment-app.zip",
+    "sha256": "70BDCC0F6DA200CC4FF09E8476CB685B2F64896F92A27CC4984FA5A0CB891AF5"
+  }
+]

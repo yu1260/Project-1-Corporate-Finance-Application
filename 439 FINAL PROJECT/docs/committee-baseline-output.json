@@ -1,0 +1,14 @@
+{
+  "as_of": "2026-12-01",
+  "ticker": "COST",
+  "market_close_usd": 1077.06,
+  "base_dcf_usd": 237.06,
+  "maximum_entry_price_usd": 213.35,
+  "valuation_pass": false,
+  "portfolio_pass": true,
+  "portfolio_failures": {},
+  "recommended_cost_weight": 0,
+  "blocking_reasons": [
+    "Market close exceeds the maximum entry price."
+  ]
+}

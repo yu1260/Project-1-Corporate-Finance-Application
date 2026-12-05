@@ -1,0 +1,163 @@
+{
+  "as_of": "2026-12-01",
+  "first_price_date": "2021-10-29",
+  "last_price_date": "2026-11-30",
+  "monthly_returns": 61,
+  "method": "Fixed weights under each stress; no reoptimization after funding.",
+  "base": {
+    "original": {
+      "weights": {
+        "SGOV": 0.6,
+        "GOVT": 0.0,
+        "IGIB": 0.0,
+        "VT": 0.4,
+        "COST": 0.0
+      },
+      "gross": 0.06196598016433577,
+      "net": 0.06096598016433577,
+      "volatility": 0.05995584156536762,
+      "reserve": 0.6,
+      "failures": []
+    },
+    "hypothetical": {
+      "weights": {
+        "SGOV": 0.6,
+        "GOVT": 0.0,
+        "IGIB": 0.0,
+        "VT": 0.35000000000000003,
+        "COST": 0.05
+      },
+      "gross": 0.0670214843639463,
+      "net": 0.0660214843639463,
+      "volatility": 0.05939647172935178,
+      "reserve": 0.6,
+      "failures": []
+    }
+  },
+  "stresses": {
+    "Alternate 36-month window": {
+      "original": {
+        "weights": {
+          "SGOV": 0.6,
+          "GOVT": 0.0,
+          "IGIB": 0.0,
+          "VT": 0.4,
+          "COST": 0.0
+        },
+        "gross": 0.0931173314349217,
+        "net": 0.09211733143492169,
+        "volatility": 0.0441952415268395,
+        "reserve": 0.6,
+        "failures": []
+      },
+      "hypothetical": {
+        "weights": {
+          "SGOV": 0.6,
+          "GOVT": 0.0,
+          "IGIB": 0.0,
+          "VT": 0.35000000000000003,
+          "COST": 0.05
+        },
+        "gross": 0.09701607685560237,
+        "net": 0.09601607685560237,
+        "volatility": 0.04282542555234538,
+        "reserve": 0.6,
+        "failures": []
+      }
+    },
+    "VT expected return minus 1 pp": {
+      "original": {
+        "weights": {
+          "SGOV": 0.6,
+          "GOVT": 0.0,
+          "IGIB": 0.0,
+          "VT": 0.4,
+          "COST": 0.0
+        },
+        "gross": 0.05796598016433578,
+        "net": 0.05696598016433578,
+        "volatility": 0.05995584156536762,
+        "reserve": 0.6,
+        "failures": [
+          "Estimated net return floor"
+        ]
+      },
+      "hypothetical": {
+        "weights": {
+          "SGOV": 0.6,
+          "GOVT": 0.0,
+          "IGIB": 0.0,
+          "VT": 0.35000000000000003,
+          "COST": 0.05
+        },
+        "gross": 0.06352148436394629,
+        "net": 0.06252148436394629,
+        "volatility": 0.05939647172935178,
+        "reserve": 0.6,
+        "failures": []
+      }
+    },
+    "Annual cost plus 25 bp": {
+      "original": {
+        "weights": {
+          "SGOV": 0.6,
+          "GOVT": 0.0,
+          "IGIB": 0.0,
+          "VT": 0.4,
+          "COST": 0.0
+        },
+        "gross": 0.06196598016433577,
+        "net": 0.05846598016433577,
+        "volatility": 0.05995584156536762,
+        "reserve": 0.6,
+        "failures": [
+          "Estimated net return floor"
+        ]
+      },
+      "hypothetical": {
+        "weights": {
+          "SGOV": 0.6,
+          "GOVT": 0.0,
+          "IGIB": 0.0,
+          "VT": 0.35000000000000003,
+          "COST": 0.05
+        },
+        "gross": 0.0670214843639463,
+        "net": 0.06352148436394629,
+        "volatility": 0.05939647172935178,
+        "reserve": 0.6,
+        "failures": []
+      }
+    },
+    "SGOV minimum plus 10 pp": {
+      "original": {
+        "weights": {
+          "SGOV": 0.6,
+          "GOVT": 0.0,
+          "IGIB": 0.0,
+          "VT": 0.4,
+          "COST": 0.0
+        },
+        "gross": 0.06196598016433577,
+        "net": 0.06096598016433577,
+        "volatility": 0.05995584156536762,
+        "reserve": 0.6,
+        "failures": []
+      },
+      "hypothetical": {
+        "weights": {
+          "SGOV": 0.6,
+          "GOVT": 0.0,
+          "IGIB": 0.0,
+          "VT": 0.35000000000000003,
+          "COST": 0.05
+        },
+        "gross": 0.0670214843639463,
+        "net": 0.0660214843639463,
+        "volatility": 0.05939647172935178,
+        "reserve": 0.6,
+        "failures": []
+      }
+    }
+  }
+}
